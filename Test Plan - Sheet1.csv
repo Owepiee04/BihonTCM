@@ -1,0 +1,182 @@
+Test Cases,Test Schedule,Assigned Tester,Date of Execution,Status,Bug IDs
+TS-01 Emergency Contacts Manager,,,,,
+"CS-01.001        
+Contacts screen loads with grouped sections",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.002        
+Pre-filled emergency contacts seeded on first launch",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.003        
+Seed routine is idempotent — no duplicates on restart",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.004        
+Add manual contact with valid name and phone",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.005        
+Add contact validation — name too short (< 2 chars)",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.006        
+Add contact validation — invalid phone format",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.007        
+Duplicate normalized phone number is rejected",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.008        
+Phone normalization strips spaces and dashes",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.009        
+International phone format accepted (+63XXXXXXXXXX)",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.010        
+Pre-filled contact delete button is disabled/hidden",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.011        
+Manual contact can be deleted with confirmation",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.012        
+Direct call button launches native dialer",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.013        
+Contacts accessible in airplane mode",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-01.014
+Type dropdown restricted to known enum values",,Jessie Louise Pongos,2026/06/08,PASSED,
+TS-02 SMS Safety Status Messenger,,,,,
+"CS-02.001        
+Safety Status screen loads Family and Barangay contacts",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-02.002        
+Selecting individual recipient enables Send button",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-02.003        
+Select All checks every contact in category",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-02.004        
+Clear All deselects all recipients",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-02.005        
+Send button disabled when no recipients selected",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-02.006        
+Message template dropdown shows three preset options",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-02.007        
+SMS compose launches with correct recipients and message body",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-02.008        
+SMS compose works with Wi-Fi and Mobile Data OFF",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-02.009        
+User-friendly error when no SMS app available on device",,Jessie Louise Pongos,2026/06/08,PASSED,
+TS-03 Emergency Supply Tracker,,,,,
+"CS-03.001        
+Supply list loads in airplane mode from Hive",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-03.002        
+Add supply item with all required fields",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-03.003        
+Expired item renders with red visual treatment",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-03.004        
+Item expiring within 7 days renders orange",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-03.005        
+Item with far expiration renders neutral/green",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-03.006        
+Local notification scheduled when item is added",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-03.007        
+Delete item removes it and cancels its notification",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-03.008        
+Edit item reschedules notification to new expiration",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-03.009        
+All CRUD operations stable in airplane mode",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-03.010        
+Card and table views both show correct expiration states",,Jessie Louise Pongos,2026/06/08,PASSED,
+TS-04 Location-Specific Warning System,,,,,
+"CS-04.001        
+Household risk classification saved as canonical value",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-04.002        
+Direct threat alert pinned above general advisories",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-04.003        
+Changing risk classification reprioritizes alert list",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-04.004        
+Alert with empty riskTags shown as general advisory",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-04.005       
+Missing household profile does not crash Alerts screen",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-04.006        
+Alert rendering works in airplane mode from Hive cache",,Jessie Louise Pongos,2026/06/08,PASSED,
+TS-05 Evacuation Center Locator,,,,,
+"CS-05.001        
+Centers sync from Supabase to Hive when online",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-05.002        
+Centers list sorted by distance when location granted",,Jessie Louise Pongos,2026/06/08,PASSED,BUG-001
+"CS-05.003        
+Centers listed alphabetically when location denied",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-05.004        
+Map markers color-coded by capacity status",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-05.005        
+Offline banner shown when device has no connection",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-05.006        
+Map and markers render fully in airplane mode",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-05.007        
+Full-capacity center shows visual warning",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-05.008        
+List/map view toggle works without crash",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-05.009        
+Map rendered via flutter_map, not Google Maps plugin",,Jessie Louise Pongos,2026/06/08,PASSED,
+TS-06 Preparedness Instruction Module,,,,,
+"CS-06.001        
+Category grid shows all seeded guide categories with read/unread counts",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-06.002        
+Guide seeding runs only once — idempotent on relaunch",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-06.003        
+Tapping a category opens its guide list",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-06.004        
+PageView Next and Back navigation advances and regresses correctly",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-06.005        
+Completing all steps marks guide isRead=true and updates category count",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-06.006        
+All guide text and images load fully in airplane mode",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-06.007        
+Previously read guide shows completed state on category grid",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-06.008        
+AI payload for completed guides contains no PII",,Jessie Louise Pongos,2026/06/08,PASSED,
+Household Profile,,,,,
+"CS-07.001        
+Onboarding saves canonical risk classification value",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-07.002        
+Risk classification updatable from profile settings",,Jessie Louise Pongos,2026/06/08,PASSED,"BUG-001, BUG-002"
+"CS-07.003        
+Household data stored locally only — no network calls",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-07.004        
+App usable without authentication on first launch",,Jessie Louise Pongos,2026/06/08,PASSED,
+TS-08 PAGASA Alert Integration,,,,,
+"CS-08.001        
+Online first launch: sync completes and alert list populates",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.002        
+Alerts render from Hive only — no direct Supabase call in UI",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.003        
+Cached alerts render correctly in airplane mode",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.004        
+Alerts screen renders in under 300ms on warm start",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.005        
+No duplicate local alerts after repeated sync cycles",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.006        
+Stale/expired cloud alerts deactivated or removed per policy",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.007        
+Freshness banner appears when cache is older than 30 minutes",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.008        
+'Offline: showing cached alerts' banner shown when offline",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.009        
+'No cached alerts yet' empty state on first launch with no data",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.010        
+Sync triggered on app launch, connectivity regain, and interval",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.012    
+Upstream API failure does not crash app or erase cached alerts",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.013
+Corrupt or malformed alert record skipped gracefully",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-08.014
+SMS and contacts features unaffected by alert sync activity",,Jessie Louise Pongos,2026/06/08,PASSED,
+TS-09 AI Preparedness Score,,,,,
+"CS-09.001        
+Gemini API successfully called and returns a valid score response",,Jessie Louise Pongos,2026/06/08,FAILED,BUG-003
+"CS-09.002        
+Score changes when number of household members is increased",,Jessie Louise Pongos,2026/06/08,FAILED,BUG-002
+"CS-09.003        
+Score changes when number of supply items is increased",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-09.004        
+Score decreases when supply items are removed or expired",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-09.005        
+Advisory (customAdvice) text displays correctly on the AI Advice screen",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-09.006        
+Missing items checklist reflects what the AI advisory recommends to buy",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-09.007        
+Sanitized prompt excludes names, phone numbers, and GPS coordinates",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-09.008        
+Expired supply items excluded from the inventory sent in the prompt",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-09.009        
+Cached score and advice load instantly with no internet connection",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-09.010        
+Recalculate blocked offline with user-friendly error and cached date shown",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-09.011        
+Dashboard circular progress indicator reflects the correct score value",,Jessie Louise Pongos,2026/06/08,PASSED,
+"CS-09.012        
+API key never hardcoded — loaded from environment variable",,Jessie Louise Pongos,2026/06/08,FAILED,BUG-003
+"CS-09.013        
+Malformed or null Gemini response handled without crash",,Jessie Louise Pongos,2026/06/08,FAILED,BUG-003
